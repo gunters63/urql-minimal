@@ -1,0 +1,20 @@
+{
+  "name": "urql-minimal",
+  "version": "1.0.0",
+  "description": "Minimal TypeScript project using urql",
+  "main": "dist/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "@urql/core": "^5.0.0",
+    "graphql": "^16.8.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.12.7"
+  }
+}
